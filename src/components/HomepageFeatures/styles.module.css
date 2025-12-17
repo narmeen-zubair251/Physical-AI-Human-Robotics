@@ -1,0 +1,35 @@
+.modules {
+  padding: 4rem 0;
+}
+
+.modulesTitle {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+.module {
+  margin-bottom: 2rem;
+}
+
+.moduleLink {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.moduleLink .card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  height: 100%;
+}
+
+.moduleLink:hover .card {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+[data-theme='dark'] .moduleLink:hover .card {
+  box-shadow: 0 8px 20px rgba(255,255,255,0.1);
+}
